@@ -1,7 +1,13 @@
 import React from "react";
 import { toast } from "react-toastify";
+import { todocontext } from "../Wrapper";
+import { useContext } from "react";
 
-const Read = ({ todos, settodos }) => {
+const Read = () => { 
+  const [todos, settodos]= useContext(todocontext);
+  
+
+  
 
   const DeleteHandler = (id) => {
     settodos(todos.filter((todo) => todo.id !== id));

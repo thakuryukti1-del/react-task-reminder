@@ -2,10 +2,11 @@ import React, { useState } from "react";
 import { nanoid } from "nanoid";
 import { useForm } from "react-hook-form";
 import { toast } from "react-toastify";
+import { todocontext } from "../Wrapper";
+import { useContext } from "react";
 
-const Create = (props) => {
-  const todos = props.todos;
-  const settodos = props.settodos;
+const Create = () => {
+   const [todos, settodos]= useContext(todocontext);
 
   const {
     register,
